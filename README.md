@@ -60,10 +60,10 @@ I'm a Revenue Analyst with 1+ year of professional experience in data analysis a
 ---
 
 ## Let’s Connect!
-- 📧 Email: joshiishrutii@gmail.com
-- 🔗 LinkedIn: https://www.linkedin.com/in/shruti-joshi-a1a129217/
-- 💼 Portfolio Website: https://peerlist.io/shrutijoshi
-- 📦 GitHub: https://github.com/Shrutiijoshi
+- Email: joshiishrutii@gmail.com
+- LinkedIn: https://www.linkedin.com/in/shruti-joshi-a1a129217/
+- Portfolio Website: https://peerlist.io/shrutijoshi
+- GitHub: https://github.com/Shrutiijoshi
 
 ---
 
