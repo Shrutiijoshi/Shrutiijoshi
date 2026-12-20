@@ -39,7 +39,7 @@ I'm a Revenue Analyst with 1+ year of professional experience in data analysis a
 
 ---
 
-### 📈 **2. International Restaurant Orders Analysis**  
+### **2. International Restaurant Orders Analysis**  
 **Tools**: SQL, MySQL
 - **Key Features:**  
    - Analysed restaurant order data to identify sales patterns and business trends.
@@ -49,7 +49,7 @@ I'm a Revenue Analyst with 1+ year of professional experience in data analysis a
 
 ---
 
-### 🧮 **3. Apple GHG Emissions Analysis**  
+### **3. Apple GHG Emissions Analysis**  
 **Tools**: Data Analysis, Power BI, Power Query, DAX 
 - **Key Results:**  
     - Analysed Apple's greenhouse gas emissions data.
