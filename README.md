@@ -8,26 +8,26 @@ I'm a Revenue Analyst with 1+ year of professional experience in data analysis a
 </p>
  
 
-## **📌 About Me**  
+## **About Me**  
 
 - 1+ year of professional experience in data analysis and business reporting.
 - Experienced in analysing revenue, occupancy, pricing, and business performance.
 - Interested in building interactive dashboards and uncovering actionable insights.
 - Continuously learning and strengthening my analytical skills. 
 
-🔍 **Key Strengths:**  
+## **Key Strengths:**  
 - Data Cleaning & Transformation  
 - Statistical Analysis  
 - Dashboard Design  
 
-💻 **Skills & Technologies:**  
+## **Skills & Technologies:**  
 - **Programming**: Python, SQL
 - **Data Visualization**: Power BI
 - **Database**: MySQL
 - **Data Analysis**: Excel, Pandas, NumPy
 - **Other Skills**: Data Cleaning, Data Transformation, Dashboard Development, DAX
 
-## **📊 Featured Projects**  
+## **Featured Projects**  
 
 ### **1. Hospitality Revenue Analysis Dashboard**  
 **Tools**: Power BI, Power Query, DAX
@@ -35,7 +35,7 @@ I'm a Revenue Analyst with 1+ year of professional experience in data analysis a
   - Developed an interactive dashboard to analyse hotel revenue and business performance.
   - Tracked key KPIs including Revenue, ADR, RevPAR, Occupancy Rate, and Realization Rate.
   - Analysed booking trends, cancellations, and revenue performance to identify business insights.
-- 📁 **[View Project](https://github.com/Shrutiijoshi/Hospitality-Revenue-Analysis)**  
+- **[View Project](https://github.com/Shrutiijoshi/Hospitality-Revenue-Analysis)**  
 
 ---
 
@@ -45,7 +45,7 @@ I'm a Revenue Analyst with 1+ year of professional experience in data analysis a
    - Analysed restaurant order data to identify sales patterns and business trends.
    - Explored order performance and customer purchasing behaviour.
    - Used SQL queries to extract meaningful insights from the dataset.
-- 📁 **[View Project](https://github.com/Shrutiijoshi/Restaurant-Order-Analysis)**  
+- **[View Project](https://github.com/Shrutiijoshi/Restaurant-Order-Analysis)**  
 
 ---
 
@@ -55,11 +55,11 @@ I'm a Revenue Analyst with 1+ year of professional experience in data analysis a
     - Analysed Apple's greenhouse gas emissions data.
     - Explored emissions trends and environmental performance.
     - Identified patterns to better understand the company's sustainability progress.
-- 📁 **[View Project](https://github.com/Shrutiijoshi/Apple_Greenhouse_Gas_Emissions)**
+- **[View Project](https://github.com/Shrutiijoshi/Apple_Greenhouse_Gas_Emissions)**
 
 ---
 
-## 🌐 Let’s Connect!
+## Let’s Connect!
 - 📧 Email: joshiishrutii@gmail.com
 - 🔗 LinkedIn: https://www.linkedin.com/in/shruti-joshi-a1a129217/
 - 💼 Portfolio Website: https://peerlist.io/shrutijoshi
@@ -67,7 +67,7 @@ I'm a Revenue Analyst with 1+ year of professional experience in data analysis a
 
 ---
 
-## 📢 Final Words
+## Final Words
 Thank you for exploring my portfolio!
 
 
