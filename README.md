@@ -4,7 +4,7 @@ Data Analyst | Revenue Analyst | Power BI | SQL | Python
 I'm a Revenue Analyst with 1+ year of professional experience in data analysis and business performance reporting. Passionate about transforming raw data into meaningful insights, identifying trends, and supporting data-driven business decisions.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Shrutiijoshi/Shrutiijoshi/main/Banner.png" width="100%" alt="Shruti Joshi Portfolio Banner">
+  <img src="Shruti Joshi Data Analyst Portfolio Banner.png" width="100%" alt="Shruti Joshi Portfolio Banner">
 </p>
  
 
